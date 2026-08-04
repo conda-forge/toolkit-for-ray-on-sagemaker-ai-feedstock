@@ -24,6 +24,11 @@ requirements:
     - hatchling
   run:
     - python >=${{ python_min }}
+    - aiohttp
+    - boto3
+    - pyyaml >=6.0
+    - ray-default >=2.0.0
+    - requests >=2.20.0
 
 tests:
   - python:
